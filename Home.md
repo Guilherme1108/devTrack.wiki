@@ -351,14 +351,8 @@ O projeto será considerado bem-sucedido quando:
 
 Este Termo de Abertura do Projeto (TAP) formaliza o início do projeto DevTrack e deverá ser revisado sempre que houver alterações relevantes de escopo, objetivos ou cronograma.
 
-**Responsável pelo projeto:** A definir
+**Responsável pelo projeto:** [Guilherme Moreira de Souza](https://www.linkedin.com/in/guilherme-moreira-08a8b8348/)
 
-**Assinatura:** ________________________________________
+**Assinatura:** Guilherme Moreira de Souza
 
-**Data:** A definir
-
-**Aprovado por (se aplicável):** A definir
-
-**Assinatura:** ________________________________________
-
-**Data:** A definir
+**Data:** 18/08/2026
